@@ -10,6 +10,9 @@ and asset lifecycle tracking.
 The backend is built using Spring Boot, providing
 secure RESTful APIs and database integration.
 
+**React frontend:**
+[Open the ITAssets React dashboard repository](https://github.com/faheem1432002/it_assets)
+
 ## Key Features
 
 - IT asset inventory management
